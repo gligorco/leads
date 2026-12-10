@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+# Django
+staticfiles/
+media/
+*.log
+# Local databases and backups
+*.sqlite3
+*.sqlite3-journal
+*.sql
+*.sql.gz
+*.dump
+*.backup
+# Customer / source data (never commit)
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+# Build / editor
+.coverage
+htmlcov/
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
